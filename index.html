@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="it">
-<head>
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#4f46e5">
+    <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="theme-color" content="#4f46e5">
@@ -2803,5 +2805,12 @@ Usa le immagini e gli appunti allegati come fonte prioritaria. Preparami ESATTAM
             initLocalAuth();
         });
     </script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+</script>
 </body>
 </html>
